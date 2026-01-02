@@ -4,7 +4,6 @@ function startSlider() {
 startSlider();
 
 
-
 startSlider();
 window.addEventListener("resize", startSlider);
 
@@ -75,4 +74,7 @@ function enviarWhatsApp() {
 
   window.open(link, "_blank");
 }
+
+
+
 
